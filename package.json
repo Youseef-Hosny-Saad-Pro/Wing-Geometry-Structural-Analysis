@@ -1,7 +1,10 @@
 {
-  "name": "react-example",
+  "name": "aerowing-studio",
   "private": true,
-  "version": "0.0.0",
+  "version": "1.0.0",
+  "description": "Interactive 3D commercial aircraft wing structural analysis and design workbench.",
+  "author": "Eng. Yosef Hosny Saad",
+  "license": "MIT",
   "type": "module",
   "scripts": {
     "dev": "vite --port=3000 --host=0.0.0.0",

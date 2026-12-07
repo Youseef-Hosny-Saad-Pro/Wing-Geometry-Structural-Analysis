@@ -37,6 +37,8 @@ function triggerBlobDownload(blob: Blob, filename: string) {
 export function exportConfigurationJSON(payload: ExportPayload) {
   const out = {
     exportedAt: new Date().toISOString(),
+    owner: 'Eng. Yosef Hosny Saad',
+    developer: 'Eng. Yosef Hosny Saad',
     disclaimer:
       'Educational and preliminary structural design estimate only. Not a certified aircraft structural substantiation tool.',
     aircraftId: payload.aircraft.id,
@@ -151,8 +153,10 @@ export function exportEngineeringPDFReport(
   doc.text(
     `Reference Aircraft: ${aircraft.designation} (${aircraft.manufacturer}) | Generated ${new Date().toLocaleDateString()}`,
     14,
-    21
+    19.5
   );
+  doc.setFontSize(8);
+  doc.text('Owner & Developer: Eng. Yosef Hosny Saad', 14, 24.5);
 
   // Disclaimer Banner
   doc.setFillColor(254, 243, 199);

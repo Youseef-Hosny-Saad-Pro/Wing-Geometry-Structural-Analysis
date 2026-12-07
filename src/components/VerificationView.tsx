@@ -15,7 +15,7 @@ export const VerificationView: React.FC = () => {
               Engineering Verification & Analytical Benchmarks
             </h1>
             <p className="text-xs text-slate-400 mt-1">
-              Live numerical verification against closed-form Euler-Bernoulli cantilever solutions, calculus derivative identities, boundary conditions, and mesh convergence.
+              Live numerical verification against closed-form Euler-Bernoulli cantilever solutions, calculus derivative identities, boundary conditions, and mesh convergence. Developed &amp; Owned by Eng. Yosef Hosny Saad.
             </p>
           </div>
           <div className="bg-[#151C28] border border-slate-700 rounded px-3.5 py-2 font-mono-tabular text-xs">

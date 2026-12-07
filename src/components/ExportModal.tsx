@@ -136,6 +136,11 @@ export const ExportModal: React.FC<ExportModalProps> = ({
           >
             Download SFD & BMD Charts as PNG
           </button>
+
+          <div className="pt-2 border-t border-slate-800/80 text-[11px] text-slate-400 flex items-center justify-between">
+            <span>Owner &amp; Developer</span>
+            <span className="text-slate-200 font-medium">Eng. Yosef Hosny Saad</span>
+          </div>
         </div>
       </div>
     </div>
